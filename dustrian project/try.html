@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+    <style>
+    body{
+        transition: background-color 0.5s ease;
+    }
+
+    #mybtn12 {
+        margin-bottom: 20px;
+    }
+    .dark-mode{
+        background-color: #222;
+        color: white;
+    }
+</style>
+</head>
+  <body id="body" >
+
+    <h1>
+light and dark mode</h1>
+
+
+
+<button id="mybtn12">Toggle mode</button>
+
+<p id="Demo_mode">Demo Try</p>
+
+
+<script>
+    document.getElementById("mybtn12").addEventListener("click", function(){
+        var body = document.getElementById("body");
+        var demo123=document.getElementById("Demo_mode");
+
+        if(body.classList.contains("dark-mode")){
+            body.classList.remove("dark-mode");
+            demo123.textContent="Light Mode";
+        }
+        else {
+            body.classList.add("dark-mode")
+            demo.textContent="Dark Mode";
+
+        }
+    });
+</script>
+
+
+<div class="container">
+    <div class="row">
+        <div class="col-xl-6 border">
+            <img src="img/1.jpg" alt="" width="100%">
+        </div>
+        <div class="col-xl-6 border">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facilis a voluptates ipsa voluptas obcaecati, cupiditate ipsam ex adipisci nostrum, doloribus cum dolore earum architecto qui iure labore enim. Aliquid, rerum.
+        </div>
+    </div>
+</div>
+    
+</body>
+</html>

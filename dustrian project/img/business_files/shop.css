@@ -1,0 +1,492 @@
+
+/*shop*/
+span.hikashop_product_name a,
+span.hikashop_product_name {
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.2;
+	text-transform: capitalize;
+	text-align: left;
+	color: var(--two_color);
+}
+.hikashop_product_price {
+	font-size: 20px;
+	font-weight: 600;
+	color: var(--one_color);
+	text-align: left;
+}
+.hikashop_product_price_full {
+	display: block !important;
+}
+.hikashop_product_price,
+.hikashop_product_price_per_unit {
+	display: inline-block !important;
+}
+.hikashop_products.display_grid .hikashop_product_image_subdiv {
+  width: auto !important;
+}
+.hikashop_products.display_grid .hikashop_product_image {
+	height: auto !important;
+}
+.hikashop_subcontainer {
+	border-radius: 0px !important;
+}
+.hikashop_products.display_grid .hikashop_subcontainer {
+	border: 1px solid #c1c1c1;
+	padding: 30px;
+	background: #ffffff;
+	position: relative;
+}
+#sp-component .hikashop_products_listing .hikashop_subcontainer {
+	border: 1px solid rgba(43, 60, 107,0.1);
+	padding: 30px 30px 30px 30px;
+	background: #ffffff;
+	position: relative;
+}
+#sp-component .hikashop_product_image_subdiv {
+	width: auto !important;
+}
+#sp-component .hikashop_product_image {
+	height: auto !important;
+}
+.hikashop_product_image_subdiv {
+	padding: 30px 30px 10px 30px;
+	position: relative;
+}
+#sp-right .hikashop_product .hikacart {
+	display: none !important;
+}
+#sp-right .hikashop_product:not(:last-child) {
+	border-bottom: 0px solid #c1c1c1 !important;
+}
+#sp-right div.hikashop_container {
+	margin: 0 !important;
+}
+.hikashop_product {
+	position: relative;
+}
+.hikashop_product .hikabtn,
+.hikashop_products.display_list .hikabtn,
+.hikashop_products.display_grid .hikabtn {
+    display: block;
+    width: 80%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%) translateX(-10px);
+    left: 55%;
+    padding: 20px 30px;
+    opacity: 0;
+    visibility: visible;
+	transition: all 0.3s ease;
+}
+#sp-right .hikashop_product_quantity_div {
+	display: none !important;
+}
+.hikashop_product:hover .hikabtn,
+.hikashop_products_listing .hikashop_subcontainer:hover .hikabtn,
+.hikashop_products.display_grid .hikashop_subcontainer:hover .hikabtn {
+    opacity: 1;
+    visibility: visible;
+}
+.hikashop_product .hikabtn:hover,
+.hikashop_products_listing .hikashop_subcontainer .hikabtn:hover ,
+.hikashop_products.display_grid .hikashop_subcontainer .hikabtn:hover {
+	background: var(--two_color) !important;
+	border: 2px solid var(--two_color) !important;
+	transition: all 0.3s ease;
+}
+.hikashop_products.display_grid .hikashop_subcontainer .hikabtn:hover {
+	background: #f6f6f6;
+	border: 2px solid #c1c1c1;
+}
+.hikashop_products.display_grid .hikabtn {
+	border: 2px solid var(--one_color) !important;
+	color: #ffffff !important;
+	font-size: 17px;
+	font-weight: 500;
+	text-transform: uppercase !important;
+}
+.hikabtn {
+	background: var(--one_color) !important;
+	border: 2px solid var(--one_color) !important;
+	color: #ffffff !important;
+	font-size: 17px;
+	font-weight: 500;
+	text-transform: uppercase !important;
+}
+.hikabtn.hikashop_switcher_grid,
+.hikabtn.hikashop_switcher_list {
+	position: relative !important;
+	background: inherit !important;
+	border: 2px solid #eee !important;
+    display: inline-block;
+    width:  auto !important;
+    padding: 5px;
+    opacity: 1 !important;
+    visibility: visible !important;
+	left: auto !important;
+}
+
+.hikashop_products.display_list .hikashop_product {
+	border: 1px solid #c1c1c1;
+	padding: 30px;
+	background: #ffffff;
+	position: relative;
+	margin-bottom: 30px;
+}
+.hikashop_products.display_list .hikashop_product_image_subdiv {
+	width: 160px !important;
+}
+.hikashop_products.display_list .hikashop_product_image {
+	height: 160px !important;
+}
+
+.hikashop_products.display_list span.hikashop_product_price_full {
+  border-width: 0px 0px 0px 0px !important;
+  margin-bottom: 5px;
+}
+
+div.hikashop_products.display_list span.hikashop_product_price_full, 
+div.hikashop_products.display_list span.hikashop_product_name {
+  width: 100% !important;
+}
+.hikashop_products.display_list span.hikashop_product_price_full, 
+.hikashop_products.display_list span.hikashop_product_name {
+	border: 0px solid #ddd !important;
+}
+.hikashop_products.display_list div.hikashop_subcontainer, 
+.hikashop_products.display_list div.hikashop_subcontainer span, 
+.hikashop_products.display_list div.hikashop_container {
+	text-align: left !important;
+}
+.hikashop_products.display_list div.hikashop_subcontainer .hikabtn {
+	background: var(--one_color);
+	border: 2px solid var(--one_color);
+	color: var(--two_color);
+	font-size: 16px;
+	font-weight: 600;
+	padding: 17px 35px;
+}
+.hikashop_product .hikabtn:hover,
+.hikashop_products.display_list div.hikashop_subcontainer .hikabtn:hover {
+	background: #f6f6f6;
+	border: 2px solid #c1c1c1;
+}
+@media only screen and (max-device-width: 1024px) {
+.hikashop_products.display_list .hikashop_product_image .hikashop_product_image_subdiv {
+	max-width: 200px !important;
+}
+.hikashop_products.display_list .hikashop_product_image_subdiv {
+	padding: 0px !important;
+}
+}
+
+.hikashop_products.display_list div.hikashop_container {
+	margin: 0!important;
+}
+.hikashop_products.display_list .hikashop_product_image_subdiv {
+	padding: 0px !important;
+}
+
+div.hikashop_footer {
+	padding: 20px 0px;
+	clear: both;
+	display: none !important;
+}
+.hikashop_products_listing_switcher span i {
+	color: var(--two_color) !important;
+}
+
+.hikashop_tabs_ul li {
+	border: 2px solid rgba(34, 54, 104,0.1);
+	padding: 15px 35px;
+	border-radius: 5px;
+	transition: all 0.3s ease;
+	font-size: 18px;
+	line-height: 32px;
+	font-weight: 500 !important;
+	text-transform: uppercase !important;
+	color: var(--one_color) !important;
+}
+.hikashop_tabs_ul li.hikashop_tabs_li_selected {
+    background: var(--two_color)!important;
+    border-color:  var(--two_color)!important;
+	color: #ffffff !important;
+}
+.hikashop_tabs_content {
+	background-color: #ffffff;
+	border: 0px solid #c1c1c1 !important;
+	padding: 20px 5% 0 5% !important;
+	margin-top: 11px !important;
+	border-radius: 0 !important;
+}
+.hikashop_tabs_ul li:not(:last-child) {
+	margin-right: 15px !important;
+}
+.hikashop_tabs_ul {
+  margin: 0px auto 7px auto !important;
+  display: block !important;
+  text-align: center !important;
+}
+.hikashop_tabs_content h3 {
+	color: var(--one_color);
+	font-size: 25px;
+	font-weight: 500;
+}
+.hikashop_product_bottom_part {
+	margin-top: 80px;
+}
+.hikashop_tabs_li.hikashop_tabs_li.ui-corner-top.hikashop_tabs_li_selected {
+	
+}
+.hikashop_tabs_li.hikashop_tabs_li.ui-corner-top {
+	margin-top: -3px !important;
+}
+.hikashop_product_name_main {
+	font-size: 30px;
+	line-height: 1.4em;
+	margin: 0 0 3px;
+	text-align: left;
+	color: var(--two_color);
+	font-weight: 600;
+}
+div#hikashop_product_right_part {
+	padding-top: 30px;
+}
+
+#hikashop_product_characteristics .form-select {
+	padding: 5px 20px;
+	height: 52px !important;
+	border-radius: 0px !important;
+	background-color: #eeeeee !important;
+	border-color: #eeeeee !important;
+}
+.hikashop_product_quantity_input_div_select select {
+	padding: 6px 20px !important;
+	height: 62px !important;
+	border-radius: 4px !important;
+	background-color: #eeeeee !important;
+	border-color: #eeeeee !important;
+	transition: 0.3s ease-in-out;
+}
+.layout-show .hikacart:hover {
+	border: 2px solid var(--two_color);
+	background: var(--two_color);
+	color: #ffffff !important;
+	transition: 0.3s ease-in-out;
+}
+.layout-show .hikacart {
+	background: var(--one_color);
+	padding: 17px 35px;
+	font-weight: 500;
+	font-size: 17px;
+	border: 2px solid var(--one_color);
+	color: #ffffff !important;
+	transition: 0.3s ease-in-out;
+	margin-top: 3px;
+	font-family: var(--salsa) !important;
+	text-transform: uppercase !important;
+	border-radius: 4px !important;
+}
+.hikashop_vote_form .hikashop_comment_textarea,
+.hikashop_comment_form input[type="text"]:not(.form-control), 
+.hikashop_comment_form input[type="email"]:not(.form-control), 
+.hikashop_comment_form input[type="url"]:not(.form-control), 
+.hikashop_comment_form input[type="date"]:not(.form-control), 
+.hikashop_comment_form input[type="password"]:not(.form-control), 
+.hikashop_comment_form input[type="search"]:not(.form-control), 
+.hikashop_comment_form input[type="tel"]:not(.form-control), 
+.hikashop_comment_form input[type="number"]:not(.form-control), 
+.hikashop_comment_form select:not(.form-select):not(.form-control) {
+	border: 1px solid #c1c1c1 !important;
+	padding: 15px 15px !important;
+	background: #ffffff !important;
+	margin-bottom: 15px;
+	border-radius: 0 !important;
+}
+#hikashop_vote_form .hikabtn {
+	background: var(--two_color);
+	border-radius: 0px !important;
+	padding: 18px 35px;
+	font-weight: 500;
+	font-size: 17px;
+	border: 2px solid var(--two_color);
+	color: #ffffff !important;
+	transition: 0.3s ease-in-out;
+	margin-top: 3px;
+	font-family: var(--salsa) !important;
+	text-transform: uppercase !important;
+}
+/**/
+.view-category.layout-listing .hikashop_products_listing .hikashop_subcontainer {
+	border: 1px solid #c1c1c1;
+	padding: 30px;
+	background: #ffffff;
+	position: relative;
+}
+.view-category.layout-listing .hikashop_product_image_subdiv {
+	padding: 30px;
+	position: relative;
+}
+
+.view-category.layout-listing .hikashop_products_listing .hikabtn {
+    display: block;
+    width: 60%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%) translateX(-10px);
+    left: 50%;
+    padding: 20px 30px;
+    opacity: 0;
+    visibility: visible;
+}
+.view-category.layout-listing .hikashop_products_listing .hikashop_subcontainer:hover .hikabtn {
+    opacity: 1;
+    visibility: visible;
+	color: var(--two_color);
+}
+.view-category.layout-listing .hikashop_products_listing .hikashop_subcontainer .hikabtn:hover {
+	background: #f6f6f6;
+	border: 2px solid #c1c1c1;
+}
+
+.view-category.layout-listing .hikashop_products_listing .hikabtn {
+	background: var(--one_color);
+	border: 2px solid var(--one_color);
+	color: var(--two_color);
+	font-size: 16px;
+	font-weight: 600;
+ 
+}
+.short_description {
+	
+}
+.hikashop_cart i {
+	color: var(--two_color);
+}
+.hikashop_cart {
+  text-align: center;
+  color: var(--two_color);
+  font-weight: 600;
+} 
+.hikashop_cart a {
+	color: var(--two_color) !important;
+}
+
+@media (max-width: 1024px) {
+.hikashop_cart {
+	line-height: 70px;
+	height: 70px;
+}
+}
+@media (min-width: 1024px) {
+.hikashop_cart {
+	line-height: 90px;
+	height: 90px;
+}
+}
+.hikashop_checkout_login h1, 
+.hikashop_checkout_login h2 {
+	color: var(--two_color);
+	font-weight: 600;
+}
+
+/**/
+.hika_j2 .btn-success, 
+.hikabtn-success,
+.hika_j2 .btn-success:hover, 
+.hikabtn-success:hover {
+	padding: 17px 35px;
+	background: var(--one_color);
+	color: var(--two_color);
+	border-color: var(--one_color);
+	font-weight: 600;
+}
+.hikashop_checkout_cart .table > :not(caption) > * > * {
+	vertical-align: middle;
+}
+.btn-primary:hover, 
+.sppb-btn-primary:hover,
+.btn-primary, 
+.sppb-btn-primary {
+	background: var(--one_color);
+	color: var(--two_color);
+	border-color: var(--one_color);
+	font-weight: 600;
+}
+.hkform-horizontal a,
+.hikashop_checkout_cart a {
+	color: var(--two_color);
+}
+
+
+.hikashop_module.nounder .hikashop_subcategories .panel h4 a {
+font-size: 16px;
+transition: all 0.4s ease-out 0s;
+color: #252525;
+font-weight: 400;
+line-height: 25px;
+}
+.hikashop_module.nounder .hikashop_subcategories .panel h4:hover a {
+	color: var(--one_color);
+	padding-left: 10px;
+}
+
+#sp-right span.hikashop_product_name a, 
+#sp-right span.hikashop_product_name {
+	font-size: 18px !important;
+}
+#sp-right .hikashop_product_price {
+	font-size: 16px !important;
+}
+#sp-right .hikashop_product_image_subdiv {
+	padding: 0;
+}
+#sp-right .hikacart:hover {
+	border: 2px solid var(--two_color);
+	background: var(--two_color);
+	color: #ffffff !important;
+	transition: 0.3s ease-in-out;
+}
+#sp-right .hikacart {
+	background: var(--one_color);
+	border-radius: 0px !important;
+	padding: 18px 35px;
+	font-weight: 600;
+	font-size: 14px;
+	border: 2px solid var(--one_color);
+	color: var(--two_color) !important;
+	transition: 0.3s ease-in-out;
+	margin-top: 3px;
+}
+#sp-right .hikashop_product:not(:last-child) {
+	border-bottom: 1px solid #c1c1c1;
+	padding-bottom: 20px;
+	padding-top: 0px;
+}
+
+.hikashop_container .hikashop_product_quantity_div {
+	display: none !important;
+}
+.hikashop_results_counter,
+.list-footer.pagination {
+	display: none !important;
+}
+div.hikashop_container {
+	margin: 0px 10px 30px 10px !important;
+}
+@media (min-width: 1200px) {
+.com-hikashop.view-product #sp-main-body .container {
+	max-width: 1240px;
+}
+}
+.hikashop_subcategories .panel {
+	border-bottom: 1px solid #f3f3f3;
+	padding: 5px 0;
+}
+/**/
+
+/*if you have childs in category, delete this from here*/
+
+.nounder ul.hikashop_category_list {display: none;}
+/*to here*/

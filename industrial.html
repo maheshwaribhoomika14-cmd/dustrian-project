@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <title>Dustrian - Joomla 5 Factory & Industrial Template Preview - ThemeForest</title>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <!-- <link rel="shortcut icon" href="icon/factory-icon orange.png" type=""> -->
+
+  <style>
+
+
+    .filter_part {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Filter Row */
+    .filter-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+
+    .filter-left {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .filter-left input {
+      padding: 10px;
+      width: 260px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .btn {
+      padding: 10px 16px;
+      border: none;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn.filter {
+      background: #ff5a1f;
+      color: #fff;
+    }
+
+    .btn.clear {
+      background: #6c757d;
+      color: #fff;
+    }
+
+    .filter-right select {
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    /* List */
+    .list-box {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+    }
+
+    .list-box a {
+      display: block;
+      padding: 14px 16px;
+      color: #0d6efd;
+      text-decoration: none;
+      border-bottom: 1px solid #e5e5e5;
+    }
+
+    .list-box a:last-child {
+      border-bottom: none;
+    }
+
+    .list-box a:hover {
+      background: #f8f9fa;
+      text-decoration: underline;
+    }
+
+
+    .custom-select {
+      position: relative;
+      width: 80px;
+      font-family: Arial, sans-serif;
+    }
+
+    .selected {
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      cursor: pointer;
+      background: #fff;
+    }
+
+    /* OPTIONS */
+    .options {
+      position: absolute;
+      bottom: 100%;
+      /* 👈 bottom to top */
+      left: 0;
+      width: 100%;
+      border: 1px solid #ccc;
+      background: #fff;
+      list-style: none;
+      padding: 0;
+      margin: 5px 0;
+      display: none;
+      max-height: 200px;
+      overflow-y: auto;
+      z-index: 100;
+    }
+
+    .options li {
+      padding: 8px 10px;
+      cursor: pointer;
+    }
+
+    .options li:hover {
+      background: #f1f1f1;
+    }
+
+    .options li.active {
+      background: #777;
+      color: #fff;
+    }
+
+    /* Show dropdown */
+    .custom-select:hover .options {
+      display: block;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .filter-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+      }
+
+      .filter-left {
+        flex-wrap: wrap;
+      }
+
+      .filter-left input {
+        width: 100%;
+      }
+
+      .filter-right {
+        align-self: flex-end;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- second line end -->
+  <section class="contact-bar">
+    <div class="contact-info social12">
+      <a href="#"><i class=" ml-3 fa fa-envelope"></i> info@example.com</a>
+      <a href="#"><i class="fa fa-clock-o"></i> 66, Broklyn St, New York, USA</a>
+    </div>
+    <div class="social-icons mr-5">
+      <a href="https://www.facebook.com"><i class="fa fa-facebook-f"></i></a>
+      <a href="https://x.com/"><i class="fa fa-twitter"></i></a>
+      <a href="https://www.pinterest.com/"><i class="fa fa-pinterest-p"></i></a>
+      <a href="http://linkedin.com"><i class="fa fa-linkedin"></i></a>
+    </div>
+  </section>
+
+
+  <!-- navbar part start -->
+
+
+  <nav class="navbar navbar-expand-sm navbar-light bg-light">
+    <a class="navbar-brand" href="home.html"><img src="img/logo (1).png" alt=""></a>
+    <button class="navbar-toggler d-lg-none" type="button" data-toggle="collapse" data-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse option" id="collapsibleNavId ">
+      <ul class="navbar-nav mx-auto mt-2 mt-lg-0  " style="gap: 20px;">
+
+        <li class="nav-item">
+          <a class="nav-link " href="home.html">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="page.html">Pages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="service.html">Service</a>
+        </li>
+
+        <li class="nav-item dropdown my-toggle2">
+          <a class="nav-link dropdown-toggle ml-2" href="project.html" id="dropdownId" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Projects</a>
+          <div class="dropdown-menu" aria-labelledby="dropdownId">
+            <a class="dropdown-item" href="project.html">Projects</a>
+            <hr>
+            <a class="dropdown-item" href="projectdetails.html">Projects Details</a>
+
+          </div>
+        </li>
+
+        <li class="nav-item dropdown my-toggle2 ml-2">
+          <a class="nav-link dropdown-toggle" href="shop.html" id="dropdownId" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Shop</a>
+          <div class="dropdown-menu" aria-labelledby="dropdownId">
+            <a class="dropdown-item" href="shop.html">Product Listing</a>
+            <hr>
+            <a class="dropdown-item" href="Product Page.html">Product Page</a>
+            <hr>
+            <a class="dropdown-item" href="cart.html">Cart</a>
+            <hr>
+            <a class="dropdown-item" href="checkoutpage.html">Checkout</a>
+
+
+
+
+
+          </div>
+        </li>
+
+
+        <li class="nav-item">
+          <a class="nav-link active" href="blog.html">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+
+
+
+      </ul>
+      <form class="form-inline my-2 my-lg-0 from">
+        <button class="btn btn-outline-success my-2 my-sm-0" type="submit mr-5">Buy Now</button>
+      </form>
+    </div>
+  </nav>
+
+  <!-- navbar part end -->
+
+
+
+  <div class="container filter_part">
+
+    <!-- Filter Row -->
+    <div class="filter-row">
+      <div class="filter-left">
+        <input type="text" placeholder="Enter Part of Title">
+
+        <button class="btn filter">Filter</button>
+        <button class="btn clear">Clear</button>
+      </div>
+
+      <div class="filter-right">
+        <select>
+          <option>5</option>
+          <option>10</option>
+          <option>15</option>
+          <option>20</option>
+          <option>25</option>
+          <option>30</option>
+          <option>50</option>
+          <option>100</option>
+          <option>All</option>
+
+        </select>
+      </div>
+    </div>
+
+    <!-- List -->
+    <div class="list-box">
+      <a href="#">Auto Desk spend building long lasting our business relationships</a>
+      <a href="#">Auto Desk spent building long lasting our business relationships</a>
+      <a href="#">Five Importances practices for Construction Entrepreneurs for now</a>
+      <a href="#">Four Importances practices for Construction Entrepreneurs</a>
+      <a href="#">Seven Importances practices for Construction Entrepreneurs</a>
+      <a href="#">We believe in building long lasting our business relationships</a>
+      <a href="#">We believe in building long lasting our business relationships</a>
+      <a href="#">We believe in building long lastings our business relationships</a>
+    </div>
+
+
+
+
+    
+
+  </div>
+
+  <br><br>
+  <br><br>
+
+    <section>
+
+        <div class="container-fluid project_start22 d-flex align-items-center p-0">
+          <div class="row w-100 Today">
+            <div class="col-lg-6 col-sm-12">
+              <h3 class="p-5 ml-5">Let's Get Your Project <br>Started Today!</h3>
+            </div>
+            <div class="col-lg-3 col-sm-6 b col-6 call1 text-center text-lg-left">
+              <p><i class=" pt-5 fa fa-phone" aria-hidden="true">Call Us</i> <br>
+              <p>+25847618</p>
+            </div>
+            <div class="col-lg-3 col-sm-6 col-6 call1 ">
+              <span><i class=" pt-5 fa fa-envelope-o" aria-hidden="true">E-mail</i> <br>
+                <p>info@example.com</p>
+              </span>
+            </div>
+
+          </div>
+        </div>
+
+  </section>
+
+
+
+    <!-- footer part start -->
+  <section>
+    <div class="container-fluid pt-xl-5 footer">
+      <div class="container ">
+        <div class="row ">
+          <div class="col-lg-4">
+            <img src="img/logo-white.jpg">
+            <p class="p-4">We are the leaders in the <br> building construction and <br> factories. We’re around over
+              <br> the
+              worldwide. We never<br> give up on the challenges.
+            </p>
+            <span>
+              <i class="fa fa-facebook ml-4" aria-hidden="true"></i>
+              <i class="fa fa-twitter ml-4" aria-hidden="true" title="Icon group item"></i>
+              <i class="fa fa-instagram ml-4 " aria-hidden="true" title="Icon group item"></i>
+              <i class="fa fa-linkedin ml-4" aria-hidden="true" title="Icon group item"></i>
+              <i class="fa fa-dribbble ml-4" aria-hidden="true"></i>
+            </span>
+          </div>
+
+
+          <div class="col-lg-2 col-sm-6 col-6 Explore ">
+            <h4>Explore</h4>
+            <ul class="list-unstyled">
+              <li><a href="home.html">Home</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="page.html">About</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Service</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="projectdetails.html">Project </a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="shop.html">Shop</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+
+          </div>
+
+
+
+          <div class="col-lg-3  col-md-4 Services">
+            <h4>Services</h4>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Construction Engineering</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Oil & Gas Refinery</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Mechanical Engineering</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Certified Company</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Civil Engineering</a></li>
+            </ul>
+            <ul class="list-unstyled">
+              <li><a href="service.html">Chemical Research</a></li>
+            </ul>
+
+          </div>
+
+
+
+
+          <div class="col-lg-2 Newsletter">
+            <h4>Newsletter</h4>
+            <p>Sign Up now for latest news update</p>
+            <input type="email" id="email1" name="email" placeholder="   Your Email" required="">
+            <div>
+              <br>
+              <button class="p-2  button1"> Subscribe</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <br><br>
+      <div class="footer-container">
+        <p class="ml-5">© 2025 <span class="brand">DUSTRIAN</span>. All Rights Reserved by <span class="highlight">CODELAYERS.NET</span>.</p>
+        <div class="footer-links mr-5">
+          <a href="privacy.html">Privacy Policy</a>
+          <span>|</span>
+          <a href="terms&condition.html">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer part end -->
+
+
+
+
+  <!-- Optional JavaScript -->
+  <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+</body>
+
+</html>
